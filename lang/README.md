@@ -27,6 +27,12 @@
 
 **Français**
 
+| Role | Indefinite sg | Definite sg | Indefinite pl | Definite pl |
+|---|---|---|---|---|
+| noun (m.) | un prono | le prono | des pronos | les pronos |
+| wiþ de | d’un prono | du prono | de pronos | des pronos |
+| wiþ à | à un prono | au prono | à des pronos | aux pronos |
+
 | Role | Masc. sg | Fem. sg | Masc. pl | Fem. pl |
 |---|---|---|---|---|
 | adjective | pronal | pronale | pronaux | pronales |
@@ -42,6 +48,11 @@
 | wiþ término (m.) | término pronal | términos pronales |
 
 **Română**
+
+| Case (n.) | Indefinite sg | Definite sg | Indefinite pl | Definite pl |
+|---|---|---|---|---|
+| Nominativ / Acuzativ | un prono | pronoul | niște pronouri | pronourile |
+| Genitiv / Dativ | unui prono | pronoului | unor pronouri | pronourilor |
 
 | Case | Indefinite sg | Definite sg | Indefinite pl | Definite pl |
 |---|---|---|---|---|
